@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Factorial Calculator Suite">
+	<listeners>
+		<listener class-name="com.qa.factorial.listeners.TestListener" />
+	</listeners>
+
+
+	<test name="Negative Tests">
+		<classes>
+			<class name="com.qa.factorial.tests.NegativeTesting" />
+		</classes>
+	</test>
+
+
+</suite>

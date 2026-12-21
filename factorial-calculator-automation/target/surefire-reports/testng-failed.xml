@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Factorial Calculator Suite]" verbose="0">
+  <listeners>
+    <listener class-name="com.qa.factorial.listeners.TestListener"/>
+  </listeners>
+  <test thread-count="5" name="Functional Tests(failed)" verbose="0">
+    <classes>
+      <class name="com.qa.factorial.tests.Class6_BoundaryValueTesting">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="verifyLargeNumber" invocation-numbers="0 1"/>
+          <include name="verifyMaximumAllowedNumber" invocation-numbers="0"/>
+        </methods>
+      </class> <!-- com.qa.factorial.tests.Class6_BoundaryValueTesting -->
+    </classes>
+  </test> <!-- Functional Tests(failed) -->
+  <test thread-count="5" name="Negative Tests(failed)" verbose="0">
+    <classes>
+      <class name="com.qa.factorial.tests.Class5_NegativeTesting">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="verifyInvalidInput" invocation-numbers="3"/>
+        </methods>
+      </class> <!-- com.qa.factorial.tests.Class5_NegativeTesting -->
+    </classes>
+  </test> <!-- Negative Tests(failed) -->
+</suite> <!-- Failed suite [Factorial Calculator Suite] -->

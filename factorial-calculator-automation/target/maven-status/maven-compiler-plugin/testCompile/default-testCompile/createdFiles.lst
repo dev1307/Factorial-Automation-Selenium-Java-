@@ -1,0 +1,10 @@
+com\qa\factorial\tests\Class4_AboutPageTest.class
+com\qa\factorial\listeners\TestListener.class
+com\qa\factorial\tests\BaseTest.class
+com\qa\factorial\tests\Class3_FactorialTests.class
+com\qa\factorial\testdata\DataProviderTestdata.class
+com\qa\factorial\tests\Class5_NegativeTesting.class
+com\qa\factorial\tests\Class6_BoundaryValueTesting.class
+com\qa\factorial\tests\Class7_DetectedBug.class
+com\qa\factorial\tests\Class1_UiValidationTest.class
+com\qa\factorial\tests\Class2_PageMetaDataTest.class

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Factorial Cross Browser Suite"
+	parallel="tests"
+	thread-count="3">
+	<listeners>
+		<listener class-name="com.qa.factorial.listeners.TestListener" />
+	</listeners>
+
+	<test name="Chrome Tests">
+		<parameter name="browserName" value="chrome" />
+		<classes>
+			<class name="com.qa.factorial.tests.UiValidationTest" />
+			<class name="com.qa.factorial.tests.FactorialTests" />
+		</classes>
+	</test>
+
+	<test name="Firefox Tests">
+		<parameter name="browserName" value="firefox" />
+		<classes>
+			<class name="com.qa.factorial.tests.UiValidationTest" />
+			<class name="com.qa.factorial.tests.FactorialTests" />
+		</classes>
+	</test>
+
+
+</suite>

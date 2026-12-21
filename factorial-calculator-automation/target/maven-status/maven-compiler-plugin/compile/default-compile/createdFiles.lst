@@ -1,0 +1,8 @@
+com\qa\factorial\base\BasePage$1.class
+com\qa\factorial\pages\FactorialPage.class
+com\qa\factorial\pages\AboutPage.class
+com\qa\factorial\utils\PageObjectManager.class
+com\qa\factorial\utils\ScreenshotUtil.class
+com\qa\factorial\utils\ExcelUtil.class
+com\qa\factorial\base\BasePage.class
+com\qa\factorial\utils\ConfigReader.class

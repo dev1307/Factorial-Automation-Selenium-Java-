@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Factorial Calculator Suite">
+	<listeners>
+		<listener class-name="com.qa.factorial.listeners.TestListener" />
+	</listeners>
+
+
+	<test name="UI and Metadata Tests">
+		<classes>
+			<class name="com.qa.factorial.tests.Class1_UiValidationTest" />
+			<class name="com.qa.factorial.tests.Class2_PageMetaDataTest" />
+			<class name="com.qa.factorial.tests.Class4_AboutPageTest" />
+		</classes>
+	</test>
+
+	<test name="Functional Tests">
+		<classes>
+			<class name="com.qa.factorial.tests.Class3_FactorialTests"/>
+			<class name="com.qa.factorial.tests.Class6_BoundaryValueTesting"/>
+		</classes>
+	</test>
+
+	<test name="Negative Tests">
+		<classes>
+			<class name="com.qa.factorial.tests.Class5_NegativeTesting"/>
+		</classes>
+	</test>
+
+	<test name="Detected Bug Test">
+		<classes>
+			<class name="com.qa.factorial.tests.Class7_DetectedBug"/>
+		</classes>
+
+	</test>
+
+
+</suite>
